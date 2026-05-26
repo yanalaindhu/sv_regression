@@ -25,7 +25,7 @@ st.write("Machine Learning Project using Support Vector Regression")
 # ---------------------------------------------------
 # LOAD DATASET
 # ---------------------------------------------------
-df = pd.read_csv("insurance.csv")
+df = pd.read_csv("sv_regression/insurance.csv")
 
 # ---------------------------------------------------
 # SHOW DATASET
